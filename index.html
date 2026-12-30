@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hSangK – hsangk.xyz</title>
+  <meta name="description"
+    content="Trang cá nhân của hSangK (hsangk.xyz)" />
+  <meta name="keywords" content="hSangK, hsangk.xyz, discord bot, discord bot, anime, profile, portfolio" />
+  <meta name="author" content="hSangK" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <link rel="canonical" href="https://hsangk.xyz/" />
+  <meta name="theme-color" content="#070a15" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hsangk.xyz/" />
+  <meta property="og:site_name" content="hSangK" />
+  <meta property="og:title" content="hSangK – Trang cá nhân &amp; Dự án" />
+  <meta property="og:description"
+    content="Trang cá nhân của hSangK (hsangk.xyz)" />
+  <meta property="og:image" content="https://hsangk.xyz/data/avatar.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="hSangK – Trang cá nhân &amp; Dự án" />
+  <meta name="twitter:description"
+    content="Trang cá nhân của hSangK (hsangk.xyz)" />
+  <meta name="twitter:image" content="https://hsangk.xyz/data/avatar.jpg" />
+
+  <!-- Google & Browser Favicons -->
+  <link rel="icon" type="image/x-icon" href="./data/favicon/favicon.ico?v=2" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./data/favicon/favicon-48.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./data/favicon/favicon-192.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./data/favicon/apple-touch-icon.png?v=2" />
+
+  <!-- Structured Data: WebSite & ProfilePage (Schema.org JSON-LD for Google Rich Snippets) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://hsangk.xyz/#website",
+        "url": "https://hsangk.xyz/",
+        "name": "hSangK",
+        "alternateName": ["hSangK", "hsangk.xyz", "hSangK Profile"],
+        "description": "Trang cá nhân của hSangK",
+        "inLanguage": "vi"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://hsangk.xyz/#profilepage",
+        "url": "https://hsangk.xyz/",
+        "name": "hSangK – Bio",
+        "isPartOf": { "@id": "https://hsangk.xyz/#website" },
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://hsangk.xyz/#author",
+          "name": "hSangK",
+          "alternateName": "hsangk",
+          "url": "https://hsangk.xyz/",
+          "image": "https://hsangk.xyz/data/avatar.jpg",
+          "sameAs": []
+        }
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap"
+    rel="stylesheet" media="print" onload="this.onload=null; this.media='all'" />
+  <link rel="stylesheet" href="styles.css?v=20261201" />
+
+  <script defer src="/_vercel/insights/script.js"></script>
+
+  <script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+
+<body>
+  <script>
+    document.body.classList.add('site-loading');
+    window.setTimeout(() => document.body.classList.remove('site-loading'), 5000);
+  </script>
+  <div id="background-next" aria-hidden="true"></div>
+  <div id="site-loader" class="site-loader" role="status" aria-live="polite" aria-label="Đang khởi tạo trang cá nhân">
+    <div class="loader-art" aria-hidden="true">
+      <!-- Có thể thay src của loader-image bằng đường dẫn GIF riêng. -->
+      <img id="loader-image" class="loader-image" src="./data/avatar.jpg" alt="" width="124" height="124" />
+      <img class="loader-decoration" src="./data/decoration/anime-dang-yeu.png" alt="" width="176" height="176" />
+    </div>
+    <div class="loader-copy">
+      <span class="loader-kicker">HSANGK.XYZ</span>
+      <strong>Initializing profile</strong>
+      <small id="loader-status">loading your little world...</small>
+    </div>
+    <div class="loader-progress" aria-hidden="true"><span></span></div>
+  </div>
+  <div id="pointer-glow" class="pointer-glow" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <main id="app-root">
+    <section id="terminal-screen" class="screen terminal-screen" data-nosnippet aria-label="Windows 11 command prompt intro">
+      <div class="cmd-window">
+        <div class="cmd-titlebar">
+          <div id="cmd-tabs" class="cmd-tabs" role="tablist" aria-label="CMD tabs"></div>
+          <button id="cmd-new-tab" class="cmd-plus" type="button" aria-label="Mở tab CMD mới">+</button>
+          <div class="cmd-controls" aria-hidden="true"><span>—</span><span>□</span><span>×</span></div>
+        </div>
+        <div class="cmd-body">
+          <div id="cmd-log" class="cmd-log" aria-live="polite"></div>
+          <form id="cmd-form" class="cmd-prompt-line" autocomplete="off">
+            <span>C:\Users\hSangK&gt;</span>
+            <input id="cmd-input" type="text" autocomplete="off" spellcheck="false" aria-label="CMD command input" />
+          </form>
+          <button id="enter-console-btn" class="cmd-continue">Join World</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile-screen" class="screen profile-screen active" aria-label="Trang hồ sơ chính">
+      <div class="profile-layout">
+      <div id="story-slide" class="story-slide" hidden>
+        <div class="story-viewport" aria-label="Nội dung trích dẫn">
+          <div id="story-track" class="story-track"><span id="story-text"></span></div>
+        </div>
+      </div>
+      <div class="profile-stack">
+      <article class="profile-console glass-panel collapsed">
+        <!-- BEGIN: Left Profile Column -->
+        <aside class="profile-left-col" aria-label="Thông tin chính">
+          <div class="profile-fixed-top">
+            <div class="profile-banner">
+              <img id="banner-image" src="https://i.pinimg.com/originals/20/cc/a0/20cca0b04e912510dbfd30b4608972b6.gif"
+                alt="Ảnh bìa hồ sơ" />
+              <div class="banner-glow"></div>
+            </div>
+
+            <div class="profile-header">
+              <div class="avatar-wrap">
+                <img id="avatar-image" class="avatar-image avatar-glow" src="./data/avatar.jpg" alt="Ảnh đại diện hSangK" />
+                <div id="avatar-fallback" class="avatar-fallback">h</div>
+                <img id="avatar-decoration" class="avatar-decoration" src="./data/decoration/anime-nani.png"
+                  alt="Trang trí avatar" />
+                <span id="status-orb" class="status-orb offline" aria-label="Trạng thái Discord"></span>
+              </div>
+
+              <div class="custom-status-pill" title="Custom status" hidden>
+                <span id="custom-status-line"></span>
+              </div>
+
+              <span id="last-updated" class="sync-clock">VN --:--:--</span>
+            </div>
+
+            <div class="identity-section" id="identity-section">
+              <h1 id="display-name"><span id="profile-typing-name" class="profile-typing-name">hSangK</span><span class="profile-typing-cursor" aria-hidden="true">|</span></h1>
+              <div class="handle-bar">
+                <span class="username">@<span id="username">lehoangsangz</span></span>
+                <span class="dot-sep">•</span>
+                <span id="clan-badge" class="server-badge" title="Clan Tag"><img id="clan-badge-icon" class="clan-badge-icon" src="" alt="Clan" style="display:none;" /><span id="clan-badge-tag"></span></span>
+                <button id="url-effect-btn" class="client-platform-btn url-effect-btn" type="button" title="Hiệu ứng URL thanh địa chỉ (Click để đổi kiểu)">
+                  <span class="url-badge-ico">⚡</span>
+                  <span id="url-effect-label">TRACE</span>
+                </button>
+                <button id="client-platform-btn" class="client-platform-btn" type="button" title="Nền tảng Discord">
+                  <svg viewBox="0 0 24 24" width="8" height="8" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="#80848e"/></svg>
+                  <span id="client-platform-text">Đang kết nối...</span>
+                </button>
+              </div>
+              <p id="status-text" class="status-subtext" hidden><span class="inline-dot offline"></span>Đang kết nối Discord...</p>
+            </div>
+
+            <div id="public-flags" class="badge-list" aria-label="Huy hiệu hồ sơ"></div>
+
+            <div class="profile-actions-row">
+              <a id="telegram-link" class="btn-primary-action" href="https://t.me/hsangz" target="_blank" rel="noopener noreferrer" title="Gửi tin nhắn qua Telegram">
+                <span>Tin nhắn</span>
+              </a>
+              <a id="discord-user-profile" class="btn-icon-action" href="https://discord.gg/mcVfA5dU" target="_blank" rel="noopener noreferrer" aria-label="Máy chủ Discord" title="Máy chủ Discord">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+              </a>
+              <button id="panelToggleBtn" class="btn-icon-action panel-toggle-btn is-collapsed" type="button" aria-label="Mở rộng bảng" aria-controls="rightPanelContainer" aria-expanded="false" aria-keyshortcuts="F" title="Mở rộng bảng (F)">
+                <svg class="toggle-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="15" y1="3" x2="15" y2="21"/>
+                  <polyline id="toggleChevron" points="11 9 8 12 11 15"/>
+                </svg>
+              </button>
+            </div>
+
+            <hr class="col-divider" />
+          </div>
+
+          <div class="profile-scroll-body">
+            <div class="info-section">
+              <div class="section-label">Tiểu sử</div>
+              <p class="bio-text">Một góc hồ sơ nhỏ gọn của hSangK — trạng thái Discord cập nhật trực tiếp tại đây.</p>
+              <div class="tags" aria-label="Thẻ hồ sơ"><span>Anime</span><span>Music</span><span>Discord</span></div>
+            </div>
+
+            <div class="info-section">
+              <div class="section-label">Kết Nối</div>
+              <div class="connections-list">
+                <a class="conn-item" href="https://t.me/hsangz" target="_blank" rel="noopener noreferrer">
+                  <span class="conn-left"><span class="conn-name">Telegram</span></span>
+                </a>
+                <a class="conn-item" id="discord-connection" href="https://discord.gg/mcVfA5dU" target="_blank" rel="noopener noreferrer">
+                  <span class="conn-left"><span class="conn-name">Discord Server</span></span>
+                </a>
+                <a class="conn-item" href="https://youtube.com/@kuzuhazz23" target="_blank" rel="noopener noreferrer">
+                  <span class="conn-left"><span class="conn-name">YouTube</span></span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+        <!-- END: Left Profile Column -->
+
+        <!-- BEGIN: Right Widgets Column -->
+        <div id="rightPanelContainer" class="right-panel-container collapsed" inert>
+          <!-- Mobile Sheet Header -->
+          <div class="mobile-panel-header">
+            <div class="mobile-drag-handle"></div>
+            <div class="mobile-header-bar">
+              <button id="closeMobilePanelBtn" class="mobile-panel-close-btn" type="button" aria-label="Đóng bảng" title="Đóng bảng">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="6" x2="6" y2="18"></line>
+                  <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="right-widgets-inner">
+            <!-- Navigation Tabs -->
+            <nav class="widgets-nav-tabs" role="tablist" aria-label="Nội dung chi tiết">
+              <button id="nav-board" class="nav-tab-btn active" data-tab="board" type="button" role="tab" aria-selected="true" aria-controls="tab-board">
+                Bảng
+                <span class="tab-indicator"></span>
+              </button>
+              <button id="nav-activity" class="nav-tab-btn" data-tab="activity" type="button" role="tab" aria-selected="false" aria-controls="tab-activity" tabindex="-1">
+                Hoạt động
+                <span class="tab-indicator"></span>
+              </button>
+              <button id="nav-websites" class="nav-tab-btn" data-tab="websites" type="button" role="tab" aria-selected="false" aria-controls="tab-websites" tabindex="-1">
+                Trang web
+                <span class="tab-indicator"></span>
+              </button>
+              <button id="nav-bot" class="nav-tab-btn" data-tab="bot" type="button" role="tab" aria-selected="false" aria-controls="tab-bot" tabindex="-1">
+                My Bot
+                <span class="tab-indicator"></span>
+              </button>
+              <button id="nav-colorizer" class="nav-tab-btn" data-tab="colorizer" type="button" role="tab" aria-selected="false" aria-controls="tab-colorizer" tabindex="-1">
+                Unity Text
+                <span class="tab-indicator"></span>
+              </button>
+            </nav>
+
+            <!-- TAB 1: Bảng (Dashboard) -->
+            <div id="tab-board" class="tab-content active" role="tabpanel" aria-labelledby="nav-board" tabindex="0">
+              <!-- Featured Showcase Card -->
+              <div class="featured-showcase-card">
+                <div class="showcase-info">
+                  <div class="showcase-tag"><span class="tag-ico">🍥</span><span>profile</span></div>
+                  <h3 class="showcase-name">hSangK</h3>
+                  <div class="showcase-meta">
+                    <span class="showcase-handle">@lehoangsangz</span>
+                    <a class="showcase-link" href="https://hsangk.xyz" target="_blank" rel="noopener noreferrer">https://hsangk.xyz</a>
+                  </div>
+                  <p class="showcase-quote">Chào mừng đến góc nhỏ của hSangK ✨</p>
+                </div>
+                <div class="showcase-art-wrap" aria-hidden="true">
+                  <img class="showcase-art" src="./data/avatar.jpg" alt="Featured artwork" />
+                  <div class="showcase-art-overlay"></div>
+                </div>
+              </div>
+
+              <!-- Widgets / Apps Grid -->
+              <div class="widgets-header">
+                <h2 class="widgets-title">Widget của Bạn</h2>
+              </div>
+              <div class="apps-grid">
+                <div class="app-card"><div class="app-text"><strong class="app-title">Mirai</strong><span class="app-detail">Discord bot · AI &amp; nhạc</span></div></div>
+                <div class="app-card"><div class="app-text"><strong class="app-title">Discord</strong><span class="app-detail">Trạng thái đồng bộ qua Lanyard</span></div></div>
+              </div>
+            </div>
+
+            <!-- TAB 2: Hoạt động (Realtime Activities) -->
+            <div id="tab-activity" class="tab-content" role="tabpanel" aria-labelledby="nav-activity" tabindex="0">
+              <p id="activity-message" class="activity-message" role="status">Đang đồng bộ Discord…</p>
+              <div id="activity-card" aria-label="Hoạt động đang chạy"></div>
+
+              <div id="spotify-card" class="realtime-spotify-card" hidden>
+                <div class="spotify-header">
+                  <span class="spotify-ico">🎧</span>
+                  <span>Spotify</span>
+                </div>
+                <strong id="spotify-status" class="spotify-song">Chưa phát hiện</strong>
+                <div id="spotify-details" class="spotify-details" hidden>
+                  <img id="spotify-art" class="spotify-art" alt="" />
+                  <div class="spotify-info">
+                    <span id="spotify-album"></span>
+                    <progress id="spotify-progress" max="1" value="0" aria-label="Tiến độ Spotify"></progress>
+                    <span id="spotify-time"></span>
+                    <a id="spotify-link" target="_blank" rel="noopener noreferrer">Mở trên Spotify ↗</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- TAB: Trang web -->
+            <div id="tab-websites" class="tab-content" role="tabpanel" aria-labelledby="nav-websites" tabindex="0">
+              <div class="widgets-header">
+                <h2 class="widgets-title">My Website</h2>
+              </div>
+              <div class="websites-list">
+                <a class="website-card" href="https://hsangk.xyz/" target="_blank" rel="noopener noreferrer">
+                  <div class="website-info"><strong class="website-name">hsangk.xyz</strong><span class="website-desc">Trang profile của hSangK.</span></div>
+                </a>
+              </div>
+            </div>
+
+            <!-- TAB 3: Unity Rich Text Colorizer -->
+            <div id="tab-colorizer" class="tab-content" role="tabpanel" aria-labelledby="nav-colorizer" tabindex="0">
+              <div class="embedded-tool-header">
+                <h3>Rich Text Colorizer</h3>
+              </div>
+
+              <label class="field-block">
+                <span>Nhập văn bản</span>
+                <textarea id="tc-input-text" rows="3">hSangK</textarea>
+              </label>
+
+              <div class="tool-grid">
+                <label class="field-block">
+                  <span>Hiệu ứng màu</span>
+                  <select id="tc-effect">
+                    <option value="two">Dải hai màu</option>
+                    <option value="mirror">Dải hai màu lặp lại</option>
+                    <option value="three">Dải ba màu</option>
+                    <option value="solid">Một màu</option>
+                    <option value="random">Màu ngẫu nhiên</option>
+                    <option value="rainbow">Cầu vồng</option>
+                  </select>
+                </label>
+                <label class="field-block">
+                  <span>Phông chữ</span>
+                  <select id="tc-font">
+                    <option value="">Mặc định</option><option>Arial</option><option>Verdana</option><option>Tahoma</option><option>Georgia</option><option>Courier New</option><option>Times New Roman</option><option>Trebuchet MS</option><option>Lucida Console</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="color-picks" aria-label="Chọn màu">
+                <label><span>Đầu</span><input id="tc-color-1" type="color" value="#ff4fd8"></label>
+                <label><span>Giữa</span><input id="tc-color-2" type="color" value="#5865f2"></label>
+                <label><span>Cuối</span><input id="tc-color-3" type="color" value="#35e8ff"></label>
+              </div>
+
+              <div class="tool-grid compact">
+                <label class="field-block"><span>Cỡ chữ</span><select id="tc-size"><option value="0">Mặc định</option><option value="12">12</option><option value="18">18</option><option value="24">24</option><option value="30">30</option><option value="36">36</option><option value="48">48</option><option value="60">60</option><option value="72">72</option><option value="90">90</option></select></label>
+                <div class="toggle-row"><label><input id="tc-bold" type="checkbox">Đậm</label><label><input id="tc-italic" type="checkbox">Ngiêng</label><label><input id="tc-word" type="checkbox">Random</label></div>
+              </div>
+
+              <div class="preview-card">
+                <span>Preview</span>
+                <div id="tc-preview" class="tc-preview"></div>
+              </div>
+
+              <label class="field-block output-block">
+                <span>Unity Rich Text</span>
+                <textarea id="tc-output" rows="4" readonly></textarea>
+              </label>
+              <button id="tc-copy" class="copy-btn" type="button" aria-live="polite">Copy Unity Rich Text</button>
+            </div>
+
+            <!-- TAB 4: My bot -->
+            <div id="tab-bot" class="tab-content" role="tabpanel" aria-labelledby="nav-bot" tabindex="0">
+              <div id="bot-catalog" class="bot-catalog"></div>
+              <template id="discord-bot-template">
+                <details class="bot-entry">
+                  <summary class="website-card bot-card">
+                    <span class="website-icon-wrap bot-icon-wrap">
+                      <img class="bot-avatar" data-bot-field="avatar" src="./data/avatar.jpg" alt="" />
+                      <span class="bot-status-dot offline" data-bot-field="statusDot" role="img" aria-label="Bot đang offline"></span>
+                    </span>
+                    <span class="website-info">
+                      <strong class="website-name" data-bot-field="name"></strong>
+                      <span class="website-desc" data-bot-field="customStatus"></span>
+                    </span>
+                    <svg class="website-arrow bot-toggle" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                  </summary>
+                  <div class="bot-details">
+                    <div class="bot-intro" data-bot-field="intro">
+                      <p data-bot-field="introduction"></p>
+                      <div class="bot-tags" data-bot-field="tags"></div>
+                    </div>
+                    <div class="bot-actions">
+                      <a class="invite-btn disabled" data-bot-field="invite" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">Thêm bot vào server</a>
+                      <span class="bot-note" data-bot-field="updatedAt">Chưa cập nhật</span>
+                    </div>
+                    <div class="bot-live-grid" data-bot-field="stats" aria-label="Thông số bot">
+                      <article><span>Ping</span><strong data-bot-field="ping">--ms</strong></article>
+                      <article><span>Servers</span><strong data-bot-field="servers">--</strong></article>
+                      <article><span>Đang phát</span><strong data-bot-field="playing">-- phòng</strong></article>
+                      <article><span>Kết nối</span><strong data-bot-field="connected">-- phòng</strong></article>
+                      <article class="wide"><span>Runtime</span><strong data-bot-field="runtime">--</strong></article>
+                      <article class="wide"><span>Lavalink</span><strong data-bot-field="lavalink">--</strong></article>
+                    </div>
+                  </div>
+                </details>
+              </template>
+              <template id="bot-pair-template">
+                <details class="bot-entry bot-entry-pair">
+                  <summary class="website-card bot-card bot-pair-card">
+                    <span class="bot-platforms">
+                      <span class="bot-platform">
+                        <span class="website-icon-wrap bot-icon-wrap">
+                          <img class="bot-avatar" data-bot-field="leftAvatar" src="./data/avatar.jpg" alt="" />
+                          <span class="bot-platform-badge discord" aria-hidden="true">DC</span>
+                        </span>
+                        <span class="website-info">
+                          <strong class="website-name" data-bot-field="leftName">Waku</strong>
+                          <span class="website-desc" data-bot-field="leftDescription">Discord</span>
+                        </span>
+                      </span>
+                      <span class="bot-platform">
+                        <span class="website-icon-wrap bot-icon-wrap">
+                          <img class="bot-avatar" data-bot-field="rightAvatar" src="./data/avatar.jpg" alt="" />
+                          <span class="bot-platform-badge telegram" aria-hidden="true">TG</span>
+                        </span>
+                        <span class="website-info">
+                          <strong class="website-name" data-bot-field="rightName">Waku</strong>
+                          <span class="website-desc" data-bot-field="rightDescription">Telegram</span>
+                        </span>
+                      </span>
+                    </span>
+                    <svg class="website-arrow bot-toggle" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+                  </summary>
+                  <div class="bot-details">
+                    <div class="bot-intro" data-bot-field="intro">
+                      <p data-bot-field="introduction"></p>
+                      <div class="bot-tags" data-bot-field="tags"></div>
+                    </div>
+                    <div class="bot-platform-actions">
+                      <div class="bot-platform-action">
+                        <span class="bot-platform-label discord">Discord</span>
+                        <a class="invite-btn" data-bot-field="leftInvite" href="#" target="_blank" rel="noopener noreferrer">Thêm vào server ↗</a>
+                      </div>
+                      <div class="bot-platform-action">
+                        <span class="bot-platform-label telegram">Telegram</span>
+                        <a class="invite-btn" data-bot-field="rightInvite" href="#" target="_blank" rel="noopener noreferrer">Chat với Waku ↗</a>
+                      </div>
+                    </div>
+                  </div>
+                </details>
+              </template>
+            </div>
+          </div>
+        </div>
+        <!-- END: Right Widgets Column -->
+      </article>
+      <section class="music-dock" aria-label="Trình phát nhạc lofi" title="Space: phát/dừng · ↑/↓: âm lượng ±10% · ←/→: chuyển bài">
+        <output id="music-volume-notice" class="music-volume-notice" aria-live="polite" aria-atomic="true"></output>
+        <audio id="audio-player" preload="metadata" loop>
+          <source src="./data/music/hsangk-song.mp3" type="audio/mpeg" />
+        </audio>
+        <img class="music-cover" src="./data/music-cover.jpg" alt="Bìa bài nhạc đang phát" />
+        <div class="music-meta">
+          <strong id="music-title">MASHUP 5IN1 TRACK 06 X CHỜ CHÚT X NƠI NÀY CÓ ANH</strong>
+          <div class="music-dock-progress">
+            <span id="music-current-time">0:00</span>
+            <input id="music-progress" type="range" min="0" max="100" value="0" step="0.1" aria-label="Tiến độ bài nhạc" />
+            <span id="music-duration">--:--</span>
+          </div>
+        </div>
+        <div class="music-controls">
+          <button id="music-prev" class="music-skip" type="button" aria-label="Bài trước" aria-keyshortcuts="ArrowLeft" title="Bài trước (←)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h3v14H6zm13 0v14L9 12z" /></svg>
+          </button>
+          <button id="music-play" class="music-play" type="button" aria-label="Phát nhạc" aria-pressed="false" aria-keyshortcuts="Space" title="Phát nhạc (Space)">
+            <span id="music-play-icon" aria-hidden="true">
+              <svg class="music-icon-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" /></svg>
+              <svg class="music-icon-pause" viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z" /></svg>
+            </span>
+          </button>
+          <button id="music-next" class="music-skip" type="button" aria-label="Bài tiếp theo" aria-keyshortcuts="ArrowRight" title="Bài tiếp theo (→)">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5h3v14h-3zM5 5v14l10-7z" /></svg>
+          </button>
+        </div>
+      </section>
+      </div>
+      </div>
+      <!-- Mobile Panel Backdrop -->
+      <div id="mobilePanelBackdrop" class="mobile-panel-backdrop"></div>
+    </section>
+  </main>
+
+  <script src="script.js?v=20261201"></script>
+  <script src="./snow.js"></script>
+</body>
+
+</html>
